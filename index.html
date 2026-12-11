@@ -1,14 +1,91 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>yummama</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0a0910">
+  <meta name="description" content="Yummama is an AI brand built around a simple idea: technology should make it easier to do what matters.">
+  <title>Yummama — Less friction. More focus.</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <main class="box">
-    <p>Completed in the project</p>
+<body id="top">
+  <header class="wrap">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true">✦</span>yummama</a>
+    <nav aria-label="Main navigation"><a class="nav-link" href="#approach">Our approach</a></nav>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="label">A clearer approach to AI</p>
+        <h1 id="hero-title">Less friction.<span>More focus.</span></h1>
+        <p class="intro">Yummama starts with a simple idea: AI should make it easier to do what matters.</p>
+        <a class="button" href="#approach">Explore our approach <span aria-hidden="true">↘</span></a>
+      </div>
+
+      <div class="visual" aria-hidden="true">
+        <svg viewBox="0 0 580 540" focusable="false">
+          <defs>
+            <radialGradient id="core" cx="35%" cy="29%" r="76%">
+              <stop stop-color="#e7dbff"/>
+              <stop offset=".3" stop-color="#a074fb"/>
+              <stop offset=".67" stop-color="#422784"/>
+              <stop offset="1" stop-color="#100b24"/>
+            </radialGradient>
+            <linearGradient id="orbit" x2="1" y2="1">
+              <stop stop-color="#8c60e0" stop-opacity=".1"/>
+              <stop offset=".54" stop-color="#c9aaff"/>
+              <stop offset="1" stop-color="#8c60e0" stop-opacity=".25"/>
+            </linearGradient>
+          </defs>
+          <g fill="none" stroke="#ceb9ff" stroke-opacity=".18">
+            <circle cx="290" cy="270" r="203"/>
+            <circle cx="290" cy="270" r="177" stroke-dasharray="2 8"/>
+            <path d="M290 43v28m0 398v28M63 270h28m398 0h28"/>
+          </g>
+          <g fill="none" stroke="url(#orbit)">
+            <ellipse cx="290" cy="270" rx="222" ry="83" transform="rotate(-32 290 270)"/>
+            <ellipse cx="290" cy="270" rx="222" ry="91" transform="rotate(41 290 270)"/>
+          </g>
+          <circle cx="290" cy="270" r="107" fill="url(#core)" stroke="#cbb1ff" stroke-opacity=".5"/>
+          <path d="M118 375c85 33 320-96 357-190" fill="none" stroke="#d6c0ff" stroke-opacity=".77"/>
+          <g fill="#f0e5ff">
+            <circle cx="118" cy="375" r="3"/>
+            <circle cx="475" cy="185" r="4"/>
+            <circle cx="430" cy="400" r="2"/>
+            <circle cx="152" cy="160" r="2"/>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <section class="principles" id="approach" aria-labelledby="approach-title">
+      <p class="label">Our approach</p>
+      <h2 id="approach-title">Useful by design.</h2>
+      <div class="cards">
+        <article class="card">
+          <span aria-hidden="true">01 /</span>
+          <h3>Start with the task</h3>
+          <p>Begin with what someone needs to get done, not with what a model can do.</p>
+        </article>
+        <article class="card">
+          <span aria-hidden="true">02 /</span>
+          <h3>Make it easy to use</h3>
+          <p>Make the next step obvious. Leave out what doesn’t help.</p>
+        </article>
+        <article class="card">
+          <span aria-hidden="true">03 /</span>
+          <h3>Keep people in control</h3>
+          <p>Let AI help with the work. Leave the decisions to the people doing it.</p>
+        </article>
+      </div>
+    </section>
   </main>
+
+  <footer class="wrap">
+    <span>Yummama</span>
+    <a class="nav-link" href="#top">Back to top ↑</a>
+  </footer>
 </body>
 </html>
